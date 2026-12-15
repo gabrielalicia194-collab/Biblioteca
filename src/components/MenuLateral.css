@@ -1,0 +1,61 @@
+.menu-lateral {
+  width: 240px;
+  background-color: #cadaf2;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 1px solid #b5c9e8;
+}
+
+.menu-lateral h2 {
+  color: #1e3a5f;
+  font-size: 20px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #a8bfe2;
+}
+
+.menu-lateral ul {
+  list-style: none;
+  padding: 0;
+  flex: 1;
+}
+
+.menu-lateral li {
+  margin-bottom: 12px;
+}
+
+.link-menu {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: #1e3a5f;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.link-menu:hover {
+  background-color: #b7ccf0;
+}
+
+.botao-sair {
+  width: 100%;
+  padding: 12px;
+  margin-top: 24px;
+  background-color: #dc3545;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.botao-sair:hover {
+  background-color: #b02a37;
+}

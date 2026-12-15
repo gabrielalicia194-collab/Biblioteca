@@ -1,0 +1,61 @@
+.pagina-detalhes-livro {
+  max-width: 720px;
+}
+
+.pagina-detalhes-livro h1 {
+  font-size: 28px;
+  color: #1e3a5f;
+  margin-bottom: 24px;
+}
+
+.cartao-detalhes {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.grupo-info {
+  margin-bottom: 20px;
+}
+
+.rotulo {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.titulo-destaque {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e3a5f;
+}
+
+.grade-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid #f1f5f9;
+  border-bottom: 1px solid #f1f5f9;
+  margin-bottom: 20px;
+}
+
+.grade-info p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.texto-descricao {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.acoes-detalhes {
+  margin-top: 28px;
+}

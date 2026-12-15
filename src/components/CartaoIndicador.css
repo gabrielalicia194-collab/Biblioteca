@@ -1,0 +1,22 @@
+.cartao-indicador {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 24px;
+  min-width: 210px;
+  flex: 1;
+}
+
+.cartao-indicador h3 {
+  color: #64748b;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.cartao-indicador p {
+  color: #1e3a5f;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+}

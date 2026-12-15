@@ -1,0 +1,27 @@
+.botao {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.botao-primary {
+  background-color: #1e3a5f;
+  color: #ffffff;
+}
+
+.botao-primary:hover {
+  background-color: #2d5685;
+}
+
+.botao-secondary {
+  background-color: #6c757d;
+  color: #ffffff;
+}
+
+.botao-secondary:hover {
+  background-color: #565e64;
+}
